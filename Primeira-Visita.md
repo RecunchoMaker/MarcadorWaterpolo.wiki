@@ -1,4 +1,4 @@
-# Primeira Visita (2015.11)
+# (2015.11)
 
 Na primeira visita, atopamos a primeira dificultade: baixar o marcador do seu emprazamento. A caixa é de ferro, e está moi oxidada. O peso debe ser uns 100Kg, polo que tentar baixalo a pulso con dúas escaleiras, non é moi boa idea.
 
